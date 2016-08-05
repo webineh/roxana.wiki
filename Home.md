@@ -8,4 +8,6 @@ it Support LTR and RTL languages for persian , arabic ,...
 * simple and lightweight
 * support 12 column responsive
 * switch Ltr to Rtl by add ltr or rtl in each div
-* support 4 type container by present 100(full weight) ,90,80,70
+* support 5 type container by present 100(full weight) ,90,80,70,60
+* custom button style and multiply color
+* and more feature Soon..
